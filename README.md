@@ -22,7 +22,7 @@ An open source design system that's fully customizable and built for how we buil
 
 </div>
 
-## Overview
+## Overview 
 
 Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day.
 
